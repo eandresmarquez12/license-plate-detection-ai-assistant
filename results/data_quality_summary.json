@@ -1,0 +1,13 @@
+{
+    "original_images": 1695,
+    "corrupted_images": 0,
+    "invalid_annotations": 0,
+    "exact_duplicates": 45,
+    "clean_images": 1650,
+    "retention_rate": 97.35,
+    "near_duplicate_pairs": 25,
+    "training_images": 1321,
+    "validation_images": 164,
+    "testing_images": 165,
+    "engineered_features": 4
+}

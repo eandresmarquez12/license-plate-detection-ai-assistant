@@ -1,0 +1,4 @@
+Metric,Original Target,Final Result,Status
+Precision (%),80,99.38,PASSED
+mAP50 (%),70,99.95,PASSED
+Inference Latency (ms),100,7.87,PASSED

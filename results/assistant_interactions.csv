@@ -1,0 +1,18 @@
+Interaction,Topic,Response
+1,Model Performance,"Precision: 99.38%
+Recall: 99.39%
+mAP50: 99.95%
+Inference latency: 7.87 ms"
+2,Dataset Quality,"Original images: 1695
+Clean images: 1650
+Duplicates removed: 45"
+3,Engineered Features,"1. Plate Area Ratio
+2. Brightness Score
+3. Image Sharpness
+4. Plate Aspect Ratio"
+4,System Limitations,"External dataset evaluation is pending.
+Plate angle estimation is not implemented.
+Predictive feature importance is not established."
+5,Responsible AI,"Educational use only.
+Protect identifiable information.
+No character recognition or vehicle tracking."

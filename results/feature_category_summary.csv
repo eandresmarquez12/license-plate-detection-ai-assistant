@@ -1,0 +1,13 @@
+Feature,Category,Images,Percentage
+plate_area_ratio,Medium,510,34.34
+plate_area_ratio,Small,493,33.2
+plate_area_ratio,Large,482,32.46
+brightness_score,Moderate,506,34.07
+brightness_score,Dark,494,33.27
+brightness_score,Bright,485,32.66
+blur_score,Medium Sharpness,512,34.48
+blur_score,Low Sharpness,489,32.93
+blur_score,High Sharpness,484,32.59
+plate_aspect_ratio,Medium,507,34.14
+plate_aspect_ratio,Narrow,497,33.47
+plate_aspect_ratio,Wide,481,32.39

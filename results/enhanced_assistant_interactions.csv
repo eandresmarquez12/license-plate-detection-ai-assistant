@@ -1,0 +1,43 @@
+Interaction,Topic,Response,Explanation
+1,Model Performance,"Precision: 99.38%
+Recall: 99.39%
+mAP50: 99.95%
+Inference latency: 7.87 ms",Reviews the final model evaluation metrics.
+2,Feature Statistics,"ENGINEERED FEATURE STATISTICS
+
+plate_area_ratio
+Mean: 0.0345
+Median: 0.0204
+Standard deviation: 0.0517
+
+brightness_score
+Mean: 116.4223
+Median: 116.8026
+Standard deviation: 23.9122
+
+blur_score
+Mean: 1136.2466
+Median: 771.8301
+Standard deviation: 1190.6679
+
+plate_aspect_ratio
+Mean: 3.5358
+Median: 3.6316
+Standard deviation: 0.9288
+
+",Explores numerical feature characteristics.
+3,Feature Contributions,"PCA FEATURE CONTRIBUTIONS
+
+plate_aspect_ratio: 41.22%
+blur_score: 40.79%
+plate_area_ratio: 16.81%
+brightness_score: 1.17%
+
+These values represent contributions to PC1, not YOLO predictive importance.",Explains statistical contributions to PC1.
+4,Data Quality Analysis,"Original images: 1695
+Clean images: 1650
+Duplicates removed: 45
+Missing feature values: 0",Reviews preprocessing and data quality.
+5,Responsible AI,"Educational use only.
+Protect identifiable information.
+No character recognition or vehicle tracking.",Explains privacy and ethical considerations.

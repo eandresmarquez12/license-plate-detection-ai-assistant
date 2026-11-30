@@ -1,0 +1,8 @@
+{
+    "validation_images": 164,
+    "total_engineered_features": 4,
+    "total_feature_categories": 12,
+    "correlation_method": "Spearman",
+    "strongest_observed_correlation": 0.3366101411710434,
+    "angle_estimation": "Not implemented"
+}
